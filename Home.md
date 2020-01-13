@@ -43,6 +43,8 @@ Base du site
 
 ![image](https://user-images.githubusercontent.com/55545596/72238093-15529680-35dd-11ea-8447-d107f8521aac.png)
 
+Contenu du site avec un exemple d'exercice
+
 ![image](https://user-images.githubusercontent.com/55545596/72238149-387d4600-35dd-11ea-90b2-c04bceb4b0b1.png)
 
 ![image](https://user-images.githubusercontent.com/55545596/72238159-4337db00-35dd-11ea-8043-e348b8ca527f.png)
