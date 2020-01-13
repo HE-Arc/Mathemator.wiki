@@ -8,3 +8,39 @@ Le sites serait basé sur le système romand et sur la pédagogie de Bloom, où 
 
 Il existe notamment GoMath (gratuit), mais qui est plutôt adapté à un niveau primaire (cycle 2) et biceps (payant), qui est simplement une base de donnée d’exercices adaptées au système romand (PER). Réaliser ce site peut donc être utile pour les enseignants, en tant que base de donnée adaptée et triée d’exercices en fonction d’un sujet d’enseignement précis, mais également pour les élèves, pour leur permettre de faciliter leur apprentissage. 
 
+
+## Objectifs 
+
+Nous nous concentrerons sur la génération des exercices de maths ainsi que l’accès des exercices en fonction des pré requis des élèves.
+
+Objectifs principaux
+créer un système d’enregistrement
+créer un système d’authentification
+mettre en place la base de donnée
+Notamment la relation pour les exercices prérequis (N-N)
+mettre en place les différentes pages du site
+gérer les exercices disponibles à l’étudiant en fonction des exercices pré requis réussi
+mettre en place quelques générateur d’exercices dans la liste
+générer aléatoirement l’exercice
+générer la solution de l’exercice
+gérer la correction de l’exercice
+permettre à l’utilisateur de voir son profil, c’est-à-dire l’historique des exercices faits. 
+
+Objectifs secondaires
+Créer un système de demande de création d’un compte enseignant
+Mettre en place plus de générateurs d’exercices
+Mettre en place une base de donnée d’exercice fixe pour des objectifs dont les exercices ne peuvent pas être généré aléatoirement
+permettre à l’enseignant de voir le profil des étudiants d’un groupe/classe
+permettre à l’enseignant d’ajouter un élève à un groupe /classe
+
+## Listes d’exercice qui peuvent être générés
+
+
+
+## Maquettes du site
+
+## Schéma de la base de donnée
+
+Cette base de données montrent tous les tables des objectifs primaires et secondaires. Nous commencerons par créer les tables Student, ExerciseDone, Exercise et Pré requis. Dans un second temps, nous ajouterons les tables restante, qui permette la gestion des groupes d’élèves (classes) par les enseignants.
+
+
