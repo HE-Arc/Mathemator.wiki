@@ -53,4 +53,6 @@ Base du site
 
 Cette base de données montrent tous les tables des objectifs primaires et secondaires. Nous commencerons par créer les tables Student, ExerciseDone, Exercise et Pré requis. Dans un second temps, nous ajouterons les tables restante, qui permette la gestion des groupes d’élèves (classes) par les enseignants.
 
+![image](https://user-images.githubusercontent.com/55545596/72238242-84c88600-35dd-11ea-8cbe-a8387c288654.png)
+
 
