@@ -47,8 +47,11 @@ Contenu du site avec un exemple d'exercice
 
 ![image](https://user-images.githubusercontent.com/55545596/72238149-387d4600-35dd-11ea-90b2-c04bceb4b0b1.png)
 
+Page de login
+
 ![image](https://user-images.githubusercontent.com/55545596/72238159-4337db00-35dd-11ea-8043-e348b8ca527f.png)
 
+Page de profil
 ![image](https://user-images.githubusercontent.com/55545596/72238173-4f239d00-35dd-11ea-884c-d5d775f32310.png)
 
 ## Schéma de la base de donnée
