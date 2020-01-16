@@ -13,25 +13,25 @@ Il existe notamment GoMath (gratuit), mais qui est plutôt adapté à un niveau 
 
 Nous nous concentrerons sur la génération des exercices de maths ainsi que l’accès des exercices en fonction des pré requis des élèves.
 
-Objectifs principaux
-créer un système d’enregistrement
-créer un système d’authentification
-mettre en place la base de donnée
-Notamment la relation pour les exercices prérequis (N-N)
-mettre en place les différentes pages du site
-gérer les exercices disponibles à l’étudiant en fonction des exercices pré requis réussi
-mettre en place quelques générateur d’exercices dans la liste
-générer aléatoirement l’exercice
-générer la solution de l’exercice
-gérer la correction de l’exercice
-permettre à l’utilisateur de voir son profil, c’est-à-dire l’historique des exercices faits. 
+### Objectifs principaux
+* créer un système d’enregistrement
+* créer un système d’authentification
+* mettre en place la base de donnée
+* Notamment la relation pour les exercices prérequis (N-N)
+* mettre en place les différentes pages du site
+* gérer les exercices disponibles à l’étudiant en fonction des exercices pré requis réussi
+* mettre en place quelques générateur d’exercices dans la liste
+* générer aléatoirement l’exercice
+* générer la solution de l’exercice
+* gérer la correction de l’exercice
+* permettre à l’utilisateur de voir son profil, c’est-à-dire l’historique des exercices faits. 
 
-Objectifs secondaires
-Créer un système de demande de création d’un compte enseignant
-Mettre en place plus de générateurs d’exercices
-Mettre en place une base de donnée d’exercice fixe pour des objectifs dont les exercices ne peuvent pas être généré aléatoirement
-permettre à l’enseignant de voir le profil des étudiants d’un groupe/classe
-permettre à l’enseignant d’ajouter un élève à un groupe /classe
+### Objectifs secondaires
+* Créer un système de demande de création d’un compte enseignant
+* Mettre en place plus de générateurs d’exercices
+* Mettre en place une base de donnée d’exercice fixe pour des objectifs dont les exercices ne peuvent pas être généré aléatoirement
+* permettre à l’enseignant de voir le profil des étudiants d’un groupe/classe
+* permettre à l’enseignant d’ajouter un élève à un groupe /classe
 
 ## Listes d’exercice qui peuvent être générés
 
