@@ -56,8 +56,8 @@ Page de profil
 
 ## Schéma de la base de donnée
 
-Cette base de données montrent tous les tables des objectifs primaires et secondaires. Nous commencerons par créer les tables Student, ExerciseDone, Exercise et Pré requis. Dans un second temps, nous ajouterons les tables restante, qui permette la gestion des groupes d’élèves (classes) par les enseignants.
+Cette base de données montrent tous les tables des objectifs primaires.
 
-![image](https://user-images.githubusercontent.com/55545596/72238242-84c88600-35dd-11ea-8cbe-a8387c288654.png)
+![image](https://user-images.githubusercontent.com/55545596/72530328-6c6f9a00-386f-11ea-8017-a354d81ff460.png)
 
 
