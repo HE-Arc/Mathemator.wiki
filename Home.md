@@ -17,13 +17,13 @@ Nous nous concentrerons sur la génération des exercices de maths ainsi que l�
 * créer un système d’enregistrement
 * créer un système d’authentification
 * mettre en place la base de donnée
-* Notamment la relation pour les exercices prérequis (N-N)
+* * Notamment la relation pour les exercices prérequis (N-N)
 * mettre en place les différentes pages du site
 * gérer les exercices disponibles à l’étudiant en fonction des exercices pré requis réussi
 * mettre en place quelques générateur d’exercices dans la liste
-* générer aléatoirement l’exercice
-* générer la solution de l’exercice
-* gérer la correction de l’exercice
+* * générer aléatoirement l’exercice
+* * générer la solution de l’exercice
+* * gérer la correction de l’exercice
 * permettre à l’utilisateur de voir son profil, c’est-à-dire l’historique des exercices faits. 
 
 ### Objectifs secondaires
