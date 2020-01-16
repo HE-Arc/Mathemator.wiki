@@ -35,7 +35,7 @@ Nous nous concentrerons sur la génération des exercices de maths ainsi que l�
 
 ## Listes d’exercice qui peuvent être générés
 
-
+Pour la version zéro confort, nous nous contenterons de faire la génération des 4 opérations de base(multiplication, soustraction, division, addition). En fonction, de notre temps à disposition, nous ajouterons des exercices plus complexes. 
 
 ## Maquettes du site
 
