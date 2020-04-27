@@ -14,5 +14,5 @@ Nous vous rendons attentif au fait que, initialement, l'exercice 2 n'est pas acc
 Si vous réussissez l'exercice 1, en accédant à l’exercice 2, cette page ne sera donc plus jamais affichée.
 Et ce même principe de prérequis est appliqué pour tous les exercices de notre site.  
 
-N'hésitez à nous contacter si vous avez un soucis à ce niveau là pendant la correction.
+N'hésitez à nous contacter si vous avez un souci à ce niveau là pendant la correction.
 
